@@ -1,0 +1,10 @@
+Lean certificate benchmarks
+Copyright 2026 the Lean certificate benchmarks contributors.
+
+Published by astandrik. OpenAI Codex prepared the reproducible example and
+technical note from the Erdős 1052 H2 project sources and measured runs.
+The project used module grouping in joint research with OpenResearch.
+
+The SharpCheck method discussed in the second comparison was contributed to
+Left to Solve. The upstream implementation and its attribution are available at
+https://github.com/lefttosolve2/open-math-agents/pull/128459.

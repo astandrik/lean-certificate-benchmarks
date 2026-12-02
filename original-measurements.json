@@ -1,0 +1,269 @@
+{
+  "module_packing": {
+    "coverage": {
+      "path": [
+        285,
+        151,
+        1951,
+        4127
+      ],
+      "before": 2646,
+      "states": 1965,
+      "first": 151320,
+      "tiles": 68,
+      "trace_sha256": "05a5c9d9f7d417fac920a6c96e235a45a9e323451be737c3eeede5f349d58989",
+      "numeric_sha256": "6228c8f4c9d31804967a6fdefd258a2143c6636cb1139e726f43aa9f14796794",
+      "semantic_sha256": "d6f7bfe19b3a756bdf72be58183b556ef10646acb692cab5dd935e3b6c6137c9",
+      "audit_sha256": "95f32247e9223f6b845ca371c0edac56e96ca07427192bf779472bad5cb37313"
+    },
+    "standard": 280,
+    "packed": 1680,
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "sources_sha256": "f3daf23cf6f99991688a2240bd3ba3885cf9350050fc1a84b9fbddc761b46910",
+    "verification_sha256": "eab207fd9cba139e27f16de695c1fc67e86426d1f9b365440a9c68c70406c179",
+    "mean_seconds": {
+      "ordinary": 113.03848579199985,
+      "packed": 94.9002203544951
+    },
+    "percent_less": 16.046097318466078,
+    "first_combined_generation_command_seconds": 0.9358925,
+    "original_summary_sha256": "78311f0d95f615e2340a0f401451b27af89185606a8dd74791932f741483913a",
+    "runs": [
+      {
+        "label": "A1",
+        "full_lean_seconds": 117.00875145901227,
+        "max_process_rss_bytes": 6269665280,
+        "sampled_process_tree_rss_bytes": 6945112064,
+        "source_bytes": 152368,
+        "numeric_modules": 8,
+        "background_lean_count": [
+          4,
+          5,
+          7
+        ],
+        "axioms": {
+          "H2Regular4127.invalid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "H2Regular4127.original": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "result_sha256": "8ed2e42b4695f397bed389911fe3249e2313175690c7cd496708e8442b2859f3"
+      },
+      {
+        "label": "B1",
+        "full_lean_seconds": 94.58836520899786,
+        "max_process_rss_bytes": 6270500864,
+        "sampled_process_tree_rss_bytes": 6835011584,
+        "source_bytes": 150818,
+        "numeric_modules": 2,
+        "background_lean_count": [
+          3,
+          5.0,
+          6
+        ],
+        "axioms": {
+          "H2Regular4127.invalid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "H2Regular4127.original": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "result_sha256": "88b2507566b68df09f044953f660ae0c06c0dac962c3b419eba96d71c7382c63"
+      },
+      {
+        "label": "B2",
+        "full_lean_seconds": 95.21207549999235,
+        "max_process_rss_bytes": 6271483904,
+        "sampled_process_tree_rss_bytes": 6863372288,
+        "source_bytes": 150818,
+        "numeric_modules": 2,
+        "background_lean_count": [
+          2,
+          5,
+          6
+        ],
+        "axioms": {
+          "H2Regular4127.invalid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "H2Regular4127.original": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "result_sha256": "dd8f5a1f73afce949a3b462197926353f189723a38049c983b052dfd083e3c7c"
+      },
+      {
+        "label": "A2",
+        "full_lean_seconds": 109.06822012498742,
+        "max_process_rss_bytes": 6269517824,
+        "sampled_process_tree_rss_bytes": 6984531968,
+        "source_bytes": 152368,
+        "numeric_modules": 8,
+        "background_lean_count": [
+          4,
+          6,
+          6
+        ],
+        "axioms": {
+          "H2Regular4127.invalid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "H2Regular4127.original": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "result_sha256": "8525785e60089dac499c4fc337c8a1dbc9f576b5d505f711cbe45137ade96741"
+      }
+    ]
+  },
+  "stronger_pruning": {
+    "leaf": 318023,
+    "path": [
+      285,
+      367,
+      383,
+      607,
+      1523
+    ],
+    "members": [
+      5,
+      11,
+      19,
+      23,
+      31,
+      43,
+      47,
+      61,
+      127,
+      367,
+      383,
+      607,
+      1523
+    ],
+    "audit_identical": true,
+    "cpu_threads": 1,
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "original_result_sha256": "951d27bc94acd6411a4211f8a32b0bb79ec8437ea245d1d622abdc6a397b65b4",
+    "control": {
+      "nodes": 5431,
+      "wall_including_deps": 51.93213963508606,
+      "peak_process_rss_bytes": 6411485184,
+      "certificate_source_bytes": 28864,
+      "generation_seconds": 0.33074066700646654,
+      "lean_compile_seconds": 50.253339875955135,
+      "modules": {
+        "H2SharpLeaf318023": {
+          "elapsed": 45.311132708971854,
+          "peak_rss": 6411485184,
+          "axioms": {
+            "H2SharpLeaf318023.result": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "H2SharpLeaf318023.original": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        "AuditH2SharpLeaf318023": {
+          "elapsed": 4.94220716698328,
+          "peak_rss": 6038192128,
+          "axioms": {
+            "H2SharpLeaf318023.result": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "H2SharpLeaf318023.original": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        }
+      }
+    },
+    "strengthened": {
+      "nodes": 4526,
+      "wall_including_deps": 79.01540704100626,
+      "peak_process_rss_bytes": 6529466368,
+      "certificate_source_bytes": 34774,
+      "generation_seconds": 0.5171550000086427,
+      "lean_compile_seconds": 76.610904207977,
+      "modules": {
+        "Saturated318023Core": {
+          "elapsed": 6.797531958960462,
+          "peak_rss": 6326026240,
+          "axioms": {
+            "Saturated318023.cuts": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "Saturated318023.refuted_default": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        "H2SharpLeaf318023": {
+          "elapsed": 65.21349508297862,
+          "peak_rss": 6529466368,
+          "axioms": {
+            "H2SharpLeaf318023.result": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "H2SharpLeaf318023.original": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        "AuditH2SharpLeaf318023": {
+          "elapsed": 4.599877166037913,
+          "peak_rss": 6036586496,
+          "axioms": {
+            "H2SharpLeaf318023.result": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "H2SharpLeaf318023.original": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
