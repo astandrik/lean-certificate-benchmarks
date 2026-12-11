@@ -20,7 +20,7 @@ and 129 common Lean modules. [Full study and replay guide](full-builds/README.md
 
 The preprint by Anton Standrik describes the study at artifact revision
 `3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b`.
-[Preprint (PDF)](paper/lean-certificate-benchmark.pdf) · [Editable manuscript](paper/lean-certificate-benchmark.md)
+[Published preprint on alphaXiv](https://www.alphaxiv.org/abs/2612.lean-search-certificate-module-grouping) · [Preprint (PDF)](paper/lean-certificate-benchmark.pdf) · [Editable manuscript](paper/lean-certificate-benchmark.md)
 
 From the repository root, reproduce the estimates and the post hoc timing
 breakdown with Python 3.11 or later.
