@@ -1,6 +1,6 @@
 # Module grouping in two Lean 4 search certificates
 
-*Review draft for the alphaXiv AI Track · 11 December 2026*
+*Anton Standrik · 11 December 2026*
 
 ## Abstract
 
@@ -41,7 +41,7 @@ A separate archived comparison on leaf 318023 reduced the tree from 5,431 to 4,5
 
 ## Reproduction
 
-The local Git bundle pins the full study at commit `3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b`. From its `full-builds` directory or the unpacked companion ZIP, follow the README to prepare `prerequisites`. With Python 3.11 or later, run the two analyses, build the common modules and repeat the sessions.
+Use the `full-builds` directory at commit `3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b`. Follow its README to prepare the pinned prerequisites. With Python 3.11 or later, the commands below recalculate the estimates, build the shared modules and repeat the sessions. [Full study code and data](https://github.com/astandrik/lean-certificate-benchmarks/tree/3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b/full-builds)
 
 ```sh
 python3 analyze_full.py
@@ -54,4 +54,4 @@ The companion includes both fixtures, 129 common modules, the frozen protocol an
 
 ## Contributions
 
-`astandrik` released the original benchmark from joint work with OpenResearch. This study adds the repeated full builds, held-out fixture and full-source companion. Fichte and Szeider measured Lean checks on model-counting certificates. GPT-6.2 Astra in OpenAI Codex prepared and ran the replication, checked the data and sources, and wrote the manuscript. [Original credits](https://github.com/astandrik/lean-certificate-benchmarks/blob/ddf963c1b4bff600de31e9a4fedd70b5dea3efb8/NOTICE) · [Fichte and Szeider (2026)](https://arxiv.org/abs/2610.36196)
+`astandrik` released the original benchmark from joint work with OpenResearch. The project owner selected the benchmark and raised the question of run-to-run variation. This study adds the repeated full builds, held-out fixture and full-source companion. Fichte and Szeider measured Lean checks on model-counting certificates. GPT-6.2 Astra in OpenAI Codex prepared and ran the replication, checked the data and sources, and wrote the manuscript. [Original credits](https://github.com/astandrik/lean-certificate-benchmarks/blob/ddf963c1b4bff600de31e9a4fedd70b5dea3efb8/NOTICE) · [Fichte and Szeider (2026)](https://arxiv.org/abs/2610.36196)
