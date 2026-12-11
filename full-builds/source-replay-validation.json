@@ -1,0 +1,51 @@
+{
+  "additional_setup_audit": 1,
+  "cases": {
+    "heldout": {
+      "audit_sha256": "d01359b7c5c0e8111586ec0979bbad5a57d0a8002093257ef60a44ee74e957f3",
+      "axioms": {
+        "H2Held2692683.invalid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "H2Held2692683.original": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "layouts_checked": [
+        "B",
+        "A"
+      ],
+      "numeric_sha256": "eaffd8300ca0a6f93ec51f834d38f8231c12b5e3be1f7f2b79c07c3a748a887e"
+    },
+    "primary": {
+      "audit_sha256": "95f32247e9223f6b845ca371c0edac56e96ca07427192bf779472bad5cb37313",
+      "axioms": {
+        "H2Regular4127.invalid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "H2Regular4127.original": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "layouts_checked": [
+        "A",
+        "B"
+      ],
+      "numeric_sha256": "6228c8f4c9d31804967a6fdefd258a2143c6636cb1139e726f43aa9f14796794"
+    }
+  },
+  "common_manifest_sha256": "e1de0f32261802ca3069e1450d625a28ff57a3c0683b1bd7654af3f0b50ed91a",
+  "completed": "2026-12-11T11:47:49+03:00",
+  "external_prerequisites": "pinned cached Formal Conjectures, Mathlib and Lean",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_modules_rebuilt": 129,
+  "started": "2026-12-11T11:36:59+03:00"
+}

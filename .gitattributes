@@ -1,0 +1,3 @@
+# The study verifies source hashes and byte-for-byte regeneration of its CSV.
+full-builds/** -text
+full-builds/full-session-times.csv whitespace=trailing-space,space-before-tab,cr-at-eol

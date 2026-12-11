@@ -1,0 +1,28 @@
+{
+  "audit_module": "BenchmarkSharedAudit",
+  "axioms": {
+    "H2OriginalOfInvalid.exclude": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "benchmark_audit_modules": 1,
+  "environment": {
+    "lake-manifest.json": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+    "lakefile.toml": "ce57c8faadfb689a04b7122efbbd4f3878cf93d90e02f11a645ad8c42bfb7107",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "formal_source_sha256": "f845b976f10ea528f28b6b561b7d074fd76d34734cd5eeb77e3b7dee8397e1d4",
+  "lake_manifest_sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "manifest_sha256": "e1de0f32261802ca3069e1450d625a28ff57a3c0683b1bd7654af3f0b50ed91a",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "project_modules": 120,
+  "published_commit": "92583c0e0d4b1a30ef9dd51284a96078768a461e",
+  "published_source": "https://github.com/lefttosolve2/open-math-agents",
+  "root": "BenchmarkSharedAudit",
+  "source_modules": 130,
+  "wrapper_sha256": "72f59a68ff12a53bd71d003b1a752146a0a2098217970d9a2eb7707e25b5d6e8"
+}

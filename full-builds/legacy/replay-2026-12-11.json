@@ -1,0 +1,573 @@
+{
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "platform": [
+    "darwin",
+    "arm64"
+  ],
+  "tiles": 68,
+  "proofs_sha256": "6228c8f4c9d31804967a6fdefd258a2143c6636cb1139e726f43aa9f14796794",
+  "sources_sha256": "4fae2ebfdcff694625a8580c0b2cceb35979905ccc30902eaf4b77f88615e206",
+  "threads": 1,
+  "shared": {
+    "seconds": 9.190548292,
+    "peak_command_rss_bytes": 933969920,
+    "load1_start_end": [
+      5.8115234375,
+      6.0
+    ],
+    "source_bytes": 601518,
+    "modules": {
+      "KernelSort": {
+        "compile": {
+          "seconds": 0.19982750000000002,
+          "rss_bytes": 422526976
+        },
+        "deps": {
+          "seconds": 0.021888916000000008,
+          "rss_bytes": 50397184
+        }
+      },
+      "PaletteNumeric": {
+        "compile": {
+          "seconds": 0.46464720800000003,
+          "rss_bytes": 693747712
+        },
+        "deps": {
+          "seconds": 0.02088762500000002,
+          "rss_bytes": 50708480
+        }
+      },
+      "EarlyGapNumbers": {
+        "compile": {
+          "seconds": 0.30590787499999994,
+          "rss_bytes": 682459136
+        },
+        "deps": {
+          "seconds": 0.021382374999999954,
+          "rss_bytes": 50528256
+        }
+      },
+      "FilteredFirstEdgeCore": {
+        "compile": {
+          "seconds": 0.27514312500000004,
+          "rss_bytes": 668696576
+        },
+        "deps": {
+          "seconds": 0.02055299999999982,
+          "rss_bytes": 50397184
+        }
+      },
+      "FilteredGapNumbers": {
+        "compile": {
+          "seconds": 0.2789804170000001,
+          "rss_bytes": 673021952
+        },
+        "deps": {
+          "seconds": 0.021300666999999995,
+          "rss_bytes": 50626560
+        }
+      },
+      "PaletteTiles": {
+        "compile": {
+          "seconds": 0.3014204169999999,
+          "rss_bytes": 680787968
+        },
+        "deps": {
+          "seconds": 0.021058708000000204,
+          "rss_bytes": 50659328
+        }
+      },
+      "HintedCore": {
+        "compile": {
+          "seconds": 0.35590804200000026,
+          "rss_bytes": 688537600
+        },
+        "deps": {
+          "seconds": 0.021507708000000125,
+          "rss_bytes": 50659328
+        }
+      },
+      "FilteredGapReplay": {
+        "compile": {
+          "seconds": 0.3171599999999999,
+          "rss_bytes": 683622400
+        },
+        "deps": {
+          "seconds": 0.021259999999999835,
+          "rss_bytes": 50659328
+        }
+      },
+      "GuidedGapReplay": {
+        "compile": {
+          "seconds": 0.3616052500000002,
+          "rss_bytes": 690290688
+        },
+        "deps": {
+          "seconds": 0.021699291999999648,
+          "rss_bytes": 50593792
+        }
+      },
+      "TipProgression": {
+        "compile": {
+          "seconds": 0.27099841699999994,
+          "rss_bytes": 669368320
+        },
+        "deps": {
+          "seconds": 0.02322979099999989,
+          "rss_bytes": 50659328
+        }
+      },
+      "ProgressionPruning": {
+        "compile": {
+          "seconds": 0.30957970899999987,
+          "rss_bytes": 681295872
+        },
+        "deps": {
+          "seconds": 0.02089895800000008,
+          "rss_bytes": 50429952
+        }
+      },
+      "RestrictedTipProgression": {
+        "compile": {
+          "seconds": 0.26979408299999985,
+          "rss_bytes": 668237824
+        },
+        "deps": {
+          "seconds": 0.02096620799999993,
+          "rss_bytes": 50626560
+        }
+      },
+      "ProgressionCutReplay": {
+        "compile": {
+          "seconds": 0.4904083339999996,
+          "rss_bytes": 694976512
+        },
+        "deps": {
+          "seconds": 0.021856999999999793,
+          "rss_bytes": 50577408
+        }
+      },
+      "BudgetProgression": {
+        "compile": {
+          "seconds": 0.31866070899999954,
+          "rss_bytes": 686080000
+        },
+        "deps": {
+          "seconds": 0.02268754099999981,
+          "rss_bytes": 50675712
+        }
+      },
+      "BudgetProgressionReplay": {
+        "compile": {
+          "seconds": 0.5321568340000002,
+          "rss_bytes": 697024512
+        },
+        "deps": {
+          "seconds": 0.02216966600000081,
+          "rss_bytes": 50462720
+        }
+      },
+      "FermatPalette": {
+        "compile": {
+          "seconds": 0.30333241599999994,
+          "rss_bytes": 680624128
+        },
+        "deps": {
+          "seconds": 0.022399165999999582,
+          "rss_bytes": 50511872
+        }
+      },
+      "K4Profile145B751Tree": {
+        "compile": {
+          "seconds": 1.5742181249999998,
+          "rss_bytes": 891371520
+        },
+        "deps": {
+          "seconds": 0.023110082999999726,
+          "rss_bytes": 51101696
+        }
+      },
+      "LargeResidualFermatData": {
+        "compile": {
+          "seconds": 1.8562352500000001,
+          "rss_bytes": 933969920
+        },
+        "deps": {
+          "seconds": 0.024479416000000143,
+          "rss_bytes": 51249152
+        }
+      }
+    },
+    "audit": null
+  },
+  "runs": {
+    "A1": {
+      "seconds": 45.411685625000004,
+      "peak_command_rss_bytes": 1027473408,
+      "load1_start_end": [
+        6.0,
+        6.2734375
+      ],
+      "source_bytes": 150705,
+      "modules": {
+        "H2Regular4127CertifiedPartShared": {
+          "compile": {
+            "seconds": 0.27886349999999993,
+            "rss_bytes": 682885120
+          },
+          "deps": {
+            "seconds": 0.02291070800000128,
+            "rss_bytes": 50757632
+          }
+        },
+        "H2Regular4127Eval000": {
+          "compile": {
+            "seconds": 6.790216541000001,
+            "rss_bytes": 1024278528
+          },
+          "deps": {
+            "seconds": 0.02285374999999945,
+            "rss_bytes": 50757632
+          }
+        },
+        "H2Regular4127Eval001": {
+          "compile": {
+            "seconds": 5.631919207999999,
+            "rss_bytes": 954286080
+          },
+          "deps": {
+            "seconds": 0.022629209000001538,
+            "rss_bytes": 50692096
+          }
+        },
+        "H2Regular4127Eval002": {
+          "compile": {
+            "seconds": 6.0147330839999995,
+            "rss_bytes": 1027473408
+          },
+          "deps": {
+            "seconds": 0.020889125000000064,
+            "rss_bytes": 50462720
+          }
+        },
+        "H2Regular4127Eval003": {
+          "compile": {
+            "seconds": 6.084717209000004,
+            "rss_bytes": 987480064
+          },
+          "deps": {
+            "seconds": 0.02247016599999796,
+            "rss_bytes": 50446336
+          }
+        },
+        "H2Regular4127Eval004": {
+          "compile": {
+            "seconds": 6.150256708999997,
+            "rss_bytes": 970817536
+          },
+          "deps": {
+            "seconds": 0.023480708000001016,
+            "rss_bytes": 50708480
+          }
+        },
+        "H2Regular4127Eval005": {
+          "compile": {
+            "seconds": 5.66813775,
+            "rss_bytes": 975847424
+          },
+          "deps": {
+            "seconds": 0.020584042000002967,
+            "rss_bytes": 50479104
+          }
+        },
+        "H2Regular4127Eval006": {
+          "compile": {
+            "seconds": 5.233093665999995,
+            "rss_bytes": 933101568
+          },
+          "deps": {
+            "seconds": 0.021046417000000872,
+            "rss_bytes": 50446336
+          }
+        },
+        "H2Regular4127Eval007": {
+          "compile": {
+            "seconds": 2.6776218329999963,
+            "rss_bytes": 966361088
+          },
+          "deps": {
+            "seconds": 0.02139879199999939,
+            "rss_bytes": 50626560
+          }
+        },
+        "H2Regular4127CertifiedPart0000": {
+          "compile": {
+            "seconds": 0.3686602499999978,
+            "rss_bytes": 691159040
+          },
+          "deps": {
+            "seconds": 0.021254584000004684,
+            "rss_bytes": 50511872
+          }
+        },
+        "CertificateAudit": {
+          "compile": {
+            "seconds": 0.2647972079999974,
+            "rss_bytes": 682016768
+          },
+          "deps": {
+            "seconds": 0.02139720800000333,
+            "rss_bytes": 50675712
+          }
+        }
+      },
+      "audit": "'checkedNumericalRoot' depends on axioms: [propext, Quot.sound]"
+    },
+    "B1": {
+      "seconds": 44.9000905,
+      "peak_command_rss_bytes": 1045200896,
+      "load1_start_end": [
+        6.2734375,
+        6.537109375
+      ],
+      "source_bytes": 149155,
+      "modules": {
+        "H2Regular4127CertifiedPartShared": {
+          "compile": {
+            "seconds": 0.2571929580000045,
+            "rss_bytes": 682803200
+          },
+          "deps": {
+            "seconds": 0.02179137499999939,
+            "rss_bytes": 50790400
+          }
+        },
+        "H2Regular4127Eval000": {
+          "compile": {
+            "seconds": 37.163327792,
+            "rss_bytes": 1045200896
+          },
+          "deps": {
+            "seconds": 0.022418499999993458,
+            "rss_bytes": 50888704
+          }
+        },
+        "H2Regular4127Eval001": {
+          "compile": {
+            "seconds": 6.7034397919999975,
+            "rss_bytes": 972767232
+          },
+          "deps": {
+            "seconds": 0.02267354200000682,
+            "rss_bytes": 50675712
+          }
+        },
+        "H2Regular4127CertifiedPart0000": {
+          "compile": {
+            "seconds": 0.396736875000002,
+            "rss_bytes": 690847744
+          },
+          "deps": {
+            "seconds": 0.02300412499999993,
+            "rss_bytes": 50790400
+          }
+        },
+        "CertificateAudit": {
+          "compile": {
+            "seconds": 0.2645252079999949,
+            "rss_bytes": 681623552
+          },
+          "deps": {
+            "seconds": 0.021050500000001193,
+            "rss_bytes": 50446336
+          }
+        }
+      },
+      "audit": "'checkedNumericalRoot' depends on axioms: [propext, Quot.sound]"
+    },
+    "B2": {
+      "seconds": 46.20286250000001,
+      "peak_command_rss_bytes": 1044922368,
+      "load1_start_end": [
+        6.537109375,
+        7.0185546875
+      ],
+      "source_bytes": 149155,
+      "modules": {
+        "H2Regular4127CertifiedPartShared": {
+          "compile": {
+            "seconds": 0.2672871660000027,
+            "rss_bytes": 682672128
+          },
+          "deps": {
+            "seconds": 0.022119790999994393,
+            "rss_bytes": 50380800
+          }
+        },
+        "H2Regular4127Eval000": {
+          "compile": {
+            "seconds": 37.994170542000006,
+            "rss_bytes": 1044922368
+          },
+          "deps": {
+            "seconds": 0.022831791000001544,
+            "rss_bytes": 50757632
+          }
+        },
+        "H2Regular4127Eval001": {
+          "compile": {
+            "seconds": 7.162359041000002,
+            "rss_bytes": 972619776
+          },
+          "deps": {
+            "seconds": 0.02332370900001024,
+            "rss_bytes": 50790400
+          }
+        },
+        "H2Regular4127CertifiedPart0000": {
+          "compile": {
+            "seconds": 0.3867111669999872,
+            "rss_bytes": 690831360
+          },
+          "deps": {
+            "seconds": 0.022502832999975908,
+            "rss_bytes": 50675712
+          }
+        },
+        "CertificateAudit": {
+          "compile": {
+            "seconds": 0.2755721670000071,
+            "rss_bytes": 681590784
+          },
+          "deps": {
+            "seconds": 0.02225112499999682,
+            "rss_bytes": 50397184
+          }
+        }
+      },
+      "audit": "'checkedNumericalRoot' depends on axioms: [propext, Quot.sound]"
+    },
+    "A2": {
+      "seconds": 44.634655167000005,
+      "peak_command_rss_bytes": 1027555328,
+      "load1_start_end": [
+        7.0185546875,
+        7.0283203125
+      ],
+      "source_bytes": 150705,
+      "modules": {
+        "H2Regular4127CertifiedPartShared": {
+          "compile": {
+            "seconds": 0.28861983400000213,
+            "rss_bytes": 682934272
+          },
+          "deps": {
+            "seconds": 0.022724000000010847,
+            "rss_bytes": 50413568
+          }
+        },
+        "H2Regular4127Eval000": {
+          "compile": {
+            "seconds": 6.563347625000006,
+            "rss_bytes": 1024212992
+          },
+          "deps": {
+            "seconds": 0.02317591700000321,
+            "rss_bytes": 50741248
+          }
+        },
+        "H2Regular4127Eval001": {
+          "compile": {
+            "seconds": 5.814170708000006,
+            "rss_bytes": 954646528
+          },
+          "deps": {
+            "seconds": 0.021468291000019235,
+            "rss_bytes": 50692096
+          }
+        },
+        "H2Regular4127Eval002": {
+          "compile": {
+            "seconds": 5.954092124999988,
+            "rss_bytes": 1027555328
+          },
+          "deps": {
+            "seconds": 0.021398916999999074,
+            "rss_bytes": 50610176
+          }
+        },
+        "H2Regular4127Eval003": {
+          "compile": {
+            "seconds": 6.021161500000005,
+            "rss_bytes": 987381760
+          },
+          "deps": {
+            "seconds": 0.020661457999977983,
+            "rss_bytes": 50462720
+          }
+        },
+        "H2Regular4127Eval004": {
+          "compile": {
+            "seconds": 5.864679124999981,
+            "rss_bytes": 970883072
+          },
+          "deps": {
+            "seconds": 0.023063332999981867,
+            "rss_bytes": 50839552
+          }
+        },
+        "H2Regular4127Eval005": {
+          "compile": {
+            "seconds": 5.549388832999995,
+            "rss_bytes": 976060416
+          },
+          "deps": {
+            "seconds": 0.022074166999999534,
+            "rss_bytes": 50626560
+          }
+        },
+        "H2Regular4127Eval006": {
+          "compile": {
+            "seconds": 4.908506917000011,
+            "rss_bytes": 932724736
+          },
+          "deps": {
+            "seconds": 0.022375582999984545,
+            "rss_bytes": 50675712
+          }
+        },
+        "H2Regular4127Eval007": {
+          "compile": {
+            "seconds": 2.7594119999999975,
+            "rss_bytes": 966475776
+          },
+          "deps": {
+            "seconds": 0.020896582999995417,
+            "rss_bytes": 50429952
+          }
+        },
+        "H2Regular4127CertifiedPart0000": {
+          "compile": {
+            "seconds": 0.3911180839999986,
+            "rss_bytes": 691044352
+          },
+          "deps": {
+            "seconds": 0.02209858300000178,
+            "rss_bytes": 50872320
+          }
+        },
+        "CertificateAudit": {
+          "compile": {
+            "seconds": 0.26890204200000767,
+            "rss_bytes": 682000384
+          },
+          "deps": {
+            "seconds": 0.02339266699999598,
+            "rss_bytes": 50724864
+          }
+        }
+      },
+      "audit": "'checkedNumericalRoot' depends on axioms: [propext, Quot.sound]"
+    }
+  }
+}

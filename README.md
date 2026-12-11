@@ -1,12 +1,40 @@
 # The cost of checking search certificates in Lean
 
+## Repeated full builds on two certificates
+
+We rebuilt two arithmetic certificates through their final mathematical audits
+in Lean 4.33.1 on an Apple M5 Max. Each certificate used two layouts of the
+same numerical proof bodies. Six sessions alternated the orders ABBA and BAAB,
+giving 48 full builds in total.
+
+| Prefix end | Numerical modules, A to B | Mean A (s) | Mean B (s) | Mean session saving (95% interval) |
+|---|---:|---:|---:|---:|
+| 4127 | 8 to 2 | 75.49 | 66.51 | 12.15% (1.83% to 22.47%) |
+| 2683 | 10 to 2 | 87.06 | 85.97 | 4.78% (−20.07% to 29.64%) |
+
+Percentages are calculated within each session, then averaged. The first
+interval supports shorter builds on that input. The held-out interval spans
+both slower and faster builds. The prespecified practical threshold was 5%.
+The companion includes the raw builds, frozen protocol, both full fixtures
+and 129 common Lean modules. [Full study and replay guide](full-builds/README.md)
+
+From the repository root, reproduce the estimates and the post hoc timing
+breakdown with Python 3.11 or later.
+
+```sh
+python3 full-builds/analyze_full.py
+python3 full-builds/timing_breakdown.py
+```
+
+## Original experiments
+
 On one branch of Erdős problem #1052, grouping the same 68 numerical proofs
 into two Lean modules instead of eight cut the mean time for the full check
 from 113.04 s to 94.90 s. On another branch, a stronger bound removed 16.7%
 of the search tree's nodes and increased checking time from 51.93 s to
 79.02 s. Within each experiment, both variants prove the same statement.
 
-## Grouping the same proofs into fewer modules
+### Grouping the same proofs into fewer modules
 
 After pruning, the branch `285 → 151 → 1951 → 4127` had 1,965 states. The
 generator split the tree into 68 pieces. A proof for each piece checks a
@@ -34,7 +62,7 @@ per layout, the two-module layout reduced full checking time by 16.05%.
 This measurement covers one prefix and two module sizes.
 [Original measurements](original-measurements.json)
 
-## The cost of a stronger pruning bound
+### The cost of a stronger pruning bound
 
 On leaf `318023` of the branch `285 → 367 → 383 → 607 → 1523`, we compared
 SharpCheck with a variant that uses additional divisibility constraints. Both

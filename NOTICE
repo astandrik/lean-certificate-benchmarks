@@ -8,3 +8,9 @@ The project used module grouping in joint research with OpenResearch.
 The SharpCheck method discussed in the second comparison was contributed to
 Left to Solve. The upstream implementation and its attribution are available at
 https://github.com/lefttosolve2/open-math-agents/pull/128459.
+
+The full-builds companion adds the two-certificate replication, its source
+fixtures and its measurements. Its shared sources include nine published
+Left to Solve reductions. Upstream paths, blob identifiers and original
+attributions are retained. The companion includes the upstream licenses for
+Open Math Agents and Formal Conjectures.
