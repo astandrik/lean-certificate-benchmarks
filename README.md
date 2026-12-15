@@ -6,6 +6,10 @@ from 113.04 s to 94.90 s. On another branch, a stronger bound removed 16.7%
 of the search tree's nodes and increased checking time from 51.93 s to
 79.02 s. Within each experiment, both variants prove the same statement.
 
+The follow-up study [Module grouping in two Lean 4 search certificates](https://www.alphaxiv.org/abs/2612.lean-search-certificate-module-grouping)
+compares two certificates across 48 full builds. The [code, protocol and raw measurements](https://github.com/astandrik/lean-certificate-benchmarks/tree/3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b/full-builds)
+include both the original 68-proof case and a second case with 91 proofs.
+
 ## Grouping the same proofs into fewer modules
 
 After pruning, the branch `285 → 151 → 1951 → 4127` had 1,965 states. The

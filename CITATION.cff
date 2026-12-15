@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the software and specify the commit you used."
+title: "The cost of checking search certificates in Lean"
+type: software
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+repository-code: "https://github.com/astandrik/lean-certificate-benchmarks"
+license: Apache-2.0
+abstract: >-
+  Code, Lean sources and measurements for comparing layouts of numerical
+  proofs in search certificates for Erdős problem 1052.
+keywords:
+  - Lean 4
+  - proof checking
+  - search certificates
+  - benchmarking
+references:
+  - type: unpublished
+    title: "Module grouping in two Lean 4 search certificates"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    url: "https://www.alphaxiv.org/abs/2612.lean-search-certificate-module-grouping"
