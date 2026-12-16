@@ -10,6 +10,11 @@ The follow-up study [Module grouping in two Lean 4 search certificates](https://
 compares two certificates across 48 full builds. The [code, protocol and raw measurements](https://github.com/astandrik/lean-certificate-benchmarks/tree/3670cd59c1f57c4e0bfc9692b797f1b8c5f2606b/full-builds)
 include both the original 68-proof case and a second case with 91 proofs.
 
+For the code and measurements from these 48 builds, cite the Zenodo archive
+of commit `3670cd59` ([10.5281/zenodo.25303450](https://doi.org/10.5281/zenodo.25303450)).
+[BibTeX](papers.bib) includes separate entries for the [preprint](https://doi.org/10.83249/dkjj-rn82)
+and the software.
+
 ## Grouping the same proofs into fewer modules
 
 After pruning, the branch `285 → 151 → 1951 → 4127` had 1,965 states. The

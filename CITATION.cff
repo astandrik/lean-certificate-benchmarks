@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, please cite the software and specify the commit you used."
+message: "For the 48-build experiment, cite the archived software below. For other runs, specify the commit you used."
 title: "The cost of checking search certificates in Lean"
 type: software
 authors:
@@ -16,6 +16,20 @@ keywords:
   - proof checking
   - search certificates
   - benchmarking
+preferred-citation:
+  type: software
+  title: "Module grouping in two Lean 4 search certificates — code and measurements"
+  authors:
+    - family-names: Standrik
+      given-names: Anton
+      orcid: "https://orcid.org/0009-0004-3091-4951"
+  version: "3670cd59"
+  date-released: "2026-12-11"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25303450"
+  url: "https://zenodo.org/records/25303450"
 references:
   - type: unpublished
     title: "Module grouping in two Lean 4 search certificates"
